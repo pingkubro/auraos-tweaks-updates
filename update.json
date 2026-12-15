@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "4.4",
+  "versionCode": 4,
+  "versionName": "4.3",
   "apkUrl": "https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.4/AuraOS-Tweaks.apk",
   "changelog": "• Dedicated full-screen Settings page with creator profile right at the top\n• One-tap background update check with live progress inside the app\n• New overlay refresh speed control, app list refresh & quick diagnostics\n• Smoother layout, cleaner dark theme & stability improvements",
   "force": false
