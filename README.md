@@ -1,4 +1,3 @@
-# auraos-tweaks-updates
 # ⚡ AuraOS Tweaks
 
 **AuraOS Tweaks** is a lightweight, no-root Android system utility designed for **realme, OnePlus, OPPO (ColorOS)** and general Android 11–17 devices. It runs system tweaks, refresh rate controls, background app management, and ADB shell tools directly on-device via built-in Wireless Debugging or Shizuku.
@@ -27,6 +26,7 @@ Grab the latest APK from the [**Releases**](https://github.com/pingkubro/auraos-
 
 ## 📱 Compatibility
 
+- **Package Name:** `com.auraos.tweaks2`
 - **Android:** Android 11 – Android 17
 - **Access Methods:** Built-in Wireless Debugging (No Root), USB `tcpip 5555`, Shizuku, or Root (`su`)
 - **UI & Refresh Rate Tweaks:** Optimized for ColorOS / realme UI / OxygenOS
@@ -35,4 +35,4 @@ Grab the latest APK from the [**Releases**](https://github.com/pingkubro/auraos-
 
 ## 👨‍💻 Developer
 
-Built by **Pingku Bro**
+Built by [**Pingku Bro**](https://github.com/pingkubro)
