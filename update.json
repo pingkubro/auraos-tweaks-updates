@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "4.4",
+  "versionCode": 4,
+  "versionName": "4.3",
   "apkUrl": "https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.4/AuraOS-Tweaks.apk",
   "changelog": "Real-time SurfaceFlinger TimeStats FPS, GPU aur CPU meter",
   "force": false
