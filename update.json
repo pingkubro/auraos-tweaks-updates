@@ -1,7 +1,7 @@
 {
   "versionCode": 5,
   "versionName": "4.4",
-  "apkUrl": "https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.4/AuraOS-Tweaks.apk",
-  "changelog": "• Dedicated full-screen Settings page with creator profile right at the top\n• One-tap background update check with live progress inside the app\n• New overlay refresh speed control, app list refresh & quick diagnostics\n• Smoother layout, cleaner dark theme & stability improvements",
+  "apkUrl": "https://github.com/pingkubro/auraos-tweaks-updates/releases/download/v4.4/AuraOS.Tweaks_4.4_arm64-v8a_armeabi-v7a.apk",
+  "changelog": "• New PYROCORE Game Assistant Hub & floating slide-in Edge Dock (Power-saving / Balanced / KAIJU)\n• 5 Custom Dock Themes (Cyberpunk Neon, Frosted Glass, Retro 8-Bit, Tactical Mech, Luxury Gold) with unique cutouts, FPS dials, animations & KAIJU sounds\n• Customise Tools grid inside the Edge Dock\n• Clear-All persistent shell watcher (no Accessibility, no permanent notification)\n• Built-in High-FPS Screen Recorder (720p/1080p, 60/90/120 FPS, Silent/Internal/Mic) saving directly to Gallery\n• Fixed floating FPS meter duplication/scope & stability improvements",
   "force": false
 }
