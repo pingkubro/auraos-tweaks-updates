@@ -17,6 +17,14 @@
 - **In-App Updater** — Checks this repository for new releases and downloads updates directly inside the app.
 
 ---
+## 🎮 New in This Update: PYROCORE Game Assistant
+
+- **Full-Screen Game Assistant Hub & Edge Dock** — Manage your games and apps, switch instantly between **Power-saving**, **Balanced**, and **KAIJU** modes, and pull out the floating slide-in Edge Dock anytime inside games.
+- **5 Custom Dock Themes (Plus Default)** — Go to **Me → Theme** to preview and apply **Cyberpunk Neon**, **Frosted Glass**, **Retro 8-Bit**, **Tactical Mech**, and **Luxury Gold** — each with unique chassis cutouts, custom button shapes, animated center FPS dials, click reactions, and synthesized PCM mode-switch/KAIJU sounds.
+- **Customise Tools Grid** — Open **Tools → Customise** to show or hide individual gaming shortcuts and save your layout automatically.
+- **Clear-All Persistent Watcher (No Accessibility)** — Detached shell watcher (`uid=2000`) auto-detects selected games even after clearing Recents, with PID-based fresh-launch detection (no duplicate animation on Recents resume), visible Recents presence, zero permanent notification, and full cleanup + battery-whitelist removal on toggle OFF.
+- **High-FPS Screen Recorder & Edge Dock Picker** — Record directly to Gallery (`DCIM/AuraOS_Rec`) with hardware encoder max-FPS detection, `720p / 1080p`, `60 / 90 / 120 FPS`, `Silent / Internal / Mic` audio, live Start/Stop button syncing, and background mic stability.
+- **Smart FPS Meter & Stability Fixes** — Fixed duplicate/stuck floating FPS meters (now properly scoped to Edge Dock vs app toggle), removed destructive auto `am kill-all` on KAIJU mode, and added the **KAIJU Boost** Quick Settings tile.
 
 ## 📥 Download
 
